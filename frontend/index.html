@@ -1,25 +1,53 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>
-            Home Page
-        </title> 
-        <link rel="stylesheet" href="css/index.css">   
-    </head>
-    <body class="index_body">
-        <div class="title">
-        <h2>
-            Welcome to Carrom Game!
-        </h2>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Play a two-player game of carrom. Line up your striker and pocket the coins."
+    />
+    <title>Carrom Game</title>
+    <link rel="stylesheet" href="css/index.css" />
+    <script src="js/index.js" defer></script>
+  </head>
+  <body class="index_body">
+    <header class="site-header">
+      <a class="brand" href="index.html">Carrom <span>Game</span></a>
+      <a class="how-link" href="#how-to-play">How to play</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">Carrom</h1>
+          <p>2 Player Game</p>
         </div>
-            <button  id="playbutton"> Play ▶</button>
-            <button class="moreoption"> ⋮ </button>
-            <div class="more" style="display: none">
-                <button class="profile">Profile</button>
-                <button class="scoreboard">Scoreboard</button>
-                <button class="setting"> Settings</button>
-            </div>
-        <script src="js/index.js">
-        </script>
-    </body>
+        <figure class="board">
+          <img src="assets/board.jpeg" alt="Carrom board with four pockets" />
+        </figure>
+        <button id="playbutton" type="button">Play game</button>
+      </section>
+
+      <section class="how-to-play" id="how-to-play" aria-labelledby="how-title">
+        <h2 id="how-title">How to play</h2>
+        <ol class="steps">
+          <li>
+            <strong>Position</strong>
+            <span>Left-click and drag your striker along the baseline.</span>
+          </li>
+          <li>
+            <strong>Aim</strong>
+            <span>Right-click near your striker, then move your mouse to adjust aim and power.</span>
+          </li>
+          <li>
+            <strong>Shoot</strong>
+            <span>Left-click to fire. Pocket a coin to keep your turn.</span>
+          </li>
+        </ol>
+        <p class="turn-note">Player 1 shoots from the bottom; Player 2 shoots from the top.</p>
+      </section>
+
+    </main>
+  </body>
 </html>
